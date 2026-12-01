@@ -1,7 +1,8 @@
 # CLAUDE.md — jade-coffee
-> Version 1.0 — 2026-06-25
-> Changes: Initial creation — governance seed
-> Previous: NONE
+> Version 1.1 — 2026-12-01
+> Changes: Standard line (CC_PROMPT_wh_v0.13_cascade_v1.0)
+> Previous: Version 1.0 — 2026-06-25 (Initial creation — governance seed). Earlier: NONE
+> Standard: White House v0.13 (via janishammer-central WH_STANDARD.md)
 
 Project: Jade Coffee — Premium coffee capsule mini-site (BUS03)
 Domain: jade.janishammer.com
